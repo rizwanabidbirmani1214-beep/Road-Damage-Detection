@@ -55,7 +55,7 @@ st.sidebar.markdown("---")
 st.sidebar.header("📍 Location Settings")
 exact_location_name = st.sidebar.text_input(
     "Inspection Location / Area Name:", 
-    value="Arfa Karim Technology Incubator, Lahore"
+    value="The University Of Lahore, Lahore"
 )
 st.sidebar.info(f"**Active Location:**\n\n{exact_location_name}")
 
@@ -227,7 +227,7 @@ elif option == "Automated PDF Audit Report":
         
         elements.append(Paragraph("AI Road Damage Inspection & Audit Report", title_style))
         elements.append(Paragraph("<b>System:</b> Enterprise YOLOv8 Pothole Detection", normal_style))
-        elements.append(Paragraph("<b>Lead Developer:</b> Rizwan Abid (Arfa Karim Technology Incubator)", normal_style))
+        elements.append(Paragraph("<b>Lead Developer:</b> Rizwan Abid (The University Of Lahore)", normal_style))
         elements.append(Paragraph(f"<b>Audit Date & Time:</b> {datetime.now().strftime('%B %d, %Y - %H:%M:%S')}", normal_style))
         elements.append(Spacer(1, 20))
         
