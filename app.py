@@ -49,7 +49,7 @@ if 'inspection_logs' not in st.session_state:
 # Sidebar Developer Info & Location Settings
 st.sidebar.markdown("---")
 st.sidebar.markdown("### Project Developer & AI Engineer")
-st.sidebar.success("**Rizwan Abid**\n\n*Computer Vision & AI Researcher*\n*Arfa Karim Technology Incubator*")
+st.sidebar.success("**Rizwan Abid**\n\n*Computer Vision & AI Researcher*\n*The University of Lahore*")
 st.sidebar.markdown("---")
 
 st.sidebar.header("📍 Location Settings")
